@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#1F3A5F" />
+  <circle cx="96" cy="96" r="64" fill="#0B7A6B" opacity="0.22" />
+  <text
+    x="96"
+    y="120"
+    text-anchor="middle"
+    font-family="Poppins, Arial, sans-serif"
+    font-weight="700"
+    font-size="92"
+    fill="#FFFFFF"
+  >A</text>
+</svg>

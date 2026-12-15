@@ -1,0 +1,24 @@
+{
+  "name": "Akribiz HR Connect",
+  "short_name": "Akribiz HR",
+  "description": "Employee self-service HR web app for Akribiz Business Solution (Demo data complementing Dynamics NAV).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#1F3A5F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
